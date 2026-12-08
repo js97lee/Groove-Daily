@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Groove Daily — 모바일</title>
+    <link rel="icon" href="assets/groove.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        color-scheme: dark;
+        background: #101011;
+      }
+      body {
+        margin: 0;
+        display: grid;
+        justify-items: center;
+      }
+      iframe {
+        display: block;
+        width: min(100%, 390px);
+        height: 100vh;
+        height: 100dvh;
+        border: 0;
+        box-shadow: 0 0 0 1px #29282a;
+      }
+      @media (max-width: 700px) {
+        iframe {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <iframe id="preview" title="Groove 모바일"></iframe>
+    <script>
+      function loadPreview() {
+        const hash = ["#about", "#episodes", "#saved"].includes(location.hash)
+          ? location.hash
+          : "#home";
+        document.querySelector("#preview").src = "./index.html" + hash;
+      }
+      loadPreview();
+      window.addEventListener("hashchange", loadPreview);
+    </script>
+  </body>
+</html>

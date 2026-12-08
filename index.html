@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#141414" />
+    <title>Groove Daily — 지금 듣기</title>
+    <link rel="icon" href="assets/groove.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="about.css" />
+    <script src="episodes.js" defer></script>
+    <script src="aib-episodes.js" defer></script>
+    <link rel="stylesheet" href="discovery.css" />
+    <script src="discovery.js" defer></script>
+    <script src="about.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">본문으로 이동</a>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="사이드바">
+        <a href="#about" class="brand" aria-label="Groove 서비스 소개"
+          ><img src="assets/groove.svg" alt="" />Groove<span>.</span></a
+        >
+        <nav class="side-nav" aria-label="메인 메뉴" id="side-nav"></nav>
+        <div class="side-channels">
+          <div class="side-label">채널</div>
+          <nav aria-label="채널" id="channel-nav"></nav>
+        </div>
+        <button class="settings-link" data-action="settings">
+          <i data-icon="settings"></i>재생 설정
+        </button>
+      </aside>
+      <div class="main-shell">
+        <header class="mobile-masthead">
+          <a href="#about" class="brand" aria-label="Groove 서비스 소개"
+            ><img src="assets/groove.svg" alt="" />Groove<span>.</span></a
+          ><button
+            class="icon-btn"
+            data-action="search"
+            aria-label="에피소드 검색"
+          >
+            <i data-icon="search"></i>
+          </button>
+        </header>
+        <main id="content" tabindex="-1"></main>
+      </div>
+    </div>
+    <section id="player" aria-label="오디오 플레이어"></section>
+    <nav class="bottom-nav" aria-label="모바일 메인 메뉴" id="bottom-nav"></nav>
+    <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+    <audio id="audio" preload="metadata"></audio>
+  </body>
+</html>
