@@ -27,7 +27,7 @@ const listeningModes = [
 ];
 let selectedMode = "speed";
 const sceneBrand = () =>
-  '<a class="wordmark" href="#about" aria-label="Groove 서비스 소개">Groove<span>.</span></a>';
+  '<a class="brand wordmark" href="#about" aria-label="Groove daily 서비스 소개"><img src="assets/groove.svg" alt="" /><span>Groove daily</span></a>';
 function listeningPanel(mode) {
   const ep = mode === "save" ? aibEpisodes[0] : current;
   let control;

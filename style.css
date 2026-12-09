@@ -136,18 +136,16 @@ i[data-icon] {
   align-self: flex-start;
   gap: 8px;
   font-family: "Helvetica Neue", Arial, sans-serif;
-  font-size: 37px;
+  font-size: 27px;
   font-weight: 750;
   line-height: 1;
-  letter-spacing: -2.3px;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
 }
 .brand img {
-  width: 38px;
-  height: 38px;
-}
-.brand span {
-  color: var(--lav);
-  margin-left: -8px;
+  width: 1.2em;
+  height: auto;
+  flex: none;
 }
 .sidebar > .brand {
   margin-left: 9px;
@@ -1174,7 +1172,9 @@ body:has(dialog[open]) {
     padding-right: 11px;
   }
   .sidebar > .brand {
-    margin-left: 9px;
+    margin-left: 4px;
+    font-size: 24px;
+    gap: 6px;
   }
   .hero {
     min-height: 247px;
@@ -1225,13 +1225,14 @@ body:has(dialog[open]) {
     padding-top: 26px;
   }
   .sidebar > .brand {
-    font-size: 0;
+    flex-direction: column;
+    font-size: 12px;
     margin: 0;
-    gap: 0;
+    gap: 4px;
     align-self: center;
   }
-  .sidebar > .brand span {
-    display: none;
+  .sidebar > .brand img {
+    width: 32px;
   }
   .side-nav {
     margin-top: 34px;
@@ -1312,13 +1313,6 @@ body:has(dialog[open]) {
     gap: 6px;
     letter-spacing: -1.65px;
     align-self: center;
-  }
-  .mobile-masthead .brand span {
-    margin-left: -6px;
-  }
-  .mobile-masthead .brand img {
-    width: 28px;
-    height: 28px;
   }
   .mobile-masthead .icon-btn {
     color: #dfdce1;

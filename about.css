@@ -74,9 +74,6 @@ body.is-about {
   font-size: clamp(26px, 2.1vw, 37px);
   line-height: 1;
 }
-.wordmark span {
-  color: #c9c4d6;
-}
 .flow-hero h1,
 .scene-text h2 {
   font-size: clamp(66px, 7.5vw, 145px);
