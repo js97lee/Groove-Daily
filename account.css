@@ -34,3 +34,7 @@ groove-account { display: inline-flex; align-items: center; }
   .flow-brand { gap: 10px; }
   .account-trigger { padding: 0 12px; }
 }
+.privacy-foot { max-width: 1470px; margin: 32px auto; padding: 8px 0; }
+.privacy-foot a, .account-policy { font-size: 12px; color: var(--muted); text-decoration: underline; }
+.account-policy { display: block; width: fit-content; margin-top: 16px; }
+.is-about .privacy-foot { padding: 0 6vw 80px; }
