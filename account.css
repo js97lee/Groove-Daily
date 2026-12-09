@@ -1,0 +1,36 @@
+groove-account { display: inline-flex; align-items: center; }
+.account-trigger {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid #ffffff38;
+  border-radius: 100px;
+  color: #faf8fd;
+  background: #28242dd9;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.account-trigger:hover, .account-action:hover { background: #433a50; }
+.sidebar > groove-account { margin: 4px 0 0 6px; }
+.mobile-masthead > groove-account { margin-left: auto; margin-right: 8px; }
+.flow-brand { display: flex; align-items: center; gap: 16px; }
+.flow-brand .brand { align-self: center; }
+#account-dialog { width: min(370px, calc(100% - 26px)); }
+#account-dialog .dialog-bar .icon-btn { font-size: 24px; }
+#account-status { color: var(--muted); line-height: 1.5; font-size: 14px; overflow-wrap: anywhere; }
+#google-signin:not(:empty) { margin-top: 18px; min-height: 42px; }
+.account-action {
+  margin-top: 16px;
+  padding: 11px 19px;
+  border: 1px solid #514957;
+  border-radius: 22px;
+  font-size: 14px;
+}
+@media (min-width: 701px) and (max-width: 930px) {
+  .sidebar > groove-account { margin-left: 0; }
+  .sidebar .account-trigger { padding: 0 8px; font-size: 12px; }
+}
+@media (max-width: 700px) {
+  .flow-brand { gap: 10px; }
+  .account-trigger { padding: 0 12px; }
+}

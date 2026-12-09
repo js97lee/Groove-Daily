@@ -891,6 +891,7 @@ document.addEventListener("input", (e) => {
 });
 document.addEventListener("keydown", (e) => {
   if (
+    document.getElementById("account-dialog").open ||
     e.ctrlKey ||
     e.metaKey ||
     e.altKey ||

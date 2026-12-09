@@ -11,6 +11,9 @@
     <link rel="icon" href="assets/groove.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="account.css" />
+    <meta name="google-signin-client_id" content="" />
+    <script type="module" src="account.js"></script>
     <script src="episodes.js" defer></script>
     <script src="aib-episodes.js" defer></script>
     <link rel="stylesheet" href="discovery.css" />
@@ -33,12 +36,13 @@
         <button class="settings-link" data-action="settings">
           <i data-icon="settings"></i>재생 설정
         </button>
+        <groove-account></groove-account>
       </aside>
       <div class="main-shell">
         <header class="mobile-masthead">
           <a href="#about" class="brand" aria-label="Groove daily 서비스 소개"
             ><img src="assets/groove.svg" alt="" /><span>Groove daily</span></a
-          ><button
+          ><groove-account></groove-account><button
             class="icon-btn"
             data-action="search"
             aria-label="에피소드 검색"
@@ -52,6 +56,18 @@
     <section id="player" aria-label="오디오 플레이어"></section>
     <nav class="bottom-nav" aria-label="모바일 메인 메뉴" id="bottom-nav"></nav>
     <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+    <dialog id="account-dialog" aria-labelledby="account-title">
+      <div class="sheet-body">
+        <div class="dialog-bar">
+          <h2 id="account-title">Groove Daily 로그인</h2>
+          <form method="dialog"><button class="icon-btn" aria-label="계정 창 닫기">×</button></form>
+        </div>
+        <p id="account-status" role="status"></p>
+        <div id="google-signin"></div>
+        <button id="account-retry" class="account-action" hidden>다시 시도</button>
+        <button id="account-signout" class="account-action" hidden>로그아웃</button>
+      </div>
+    </dialog>
     <div id="notice" class="notice" role="status" aria-live="polite"></div>
     <audio id="audio" preload="metadata"></audio>
   </body>

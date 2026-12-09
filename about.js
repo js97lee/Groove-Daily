@@ -64,7 +64,7 @@ function aboutPage() {
     mode = listeningModes.find((m) => m[0] === selectedMode);
   return `<div class="about-page">
  <section class="flow-hero flow-scene" id="opening" aria-labelledby="about-title">
-  <header class="flow-brand">${sceneBrand()}</header>
+  <header class="flow-brand">${sceneBrand()}<groove-account></groove-account></header>
   <h1 id="about-title">오늘의 기술을,<br>귀로 <span class="headline-wave" aria-hidden="true">${icon("wave")}</span> 듣다.</h1>
   <div class="hero-foot"><div class="flow-intro"><p>출근길과 일하는 사이, AI·IT 뉴스를 듣는 시간.<br>Groove에서 한국어 오디오 브리핑을 만나보세요.</p>
   <div class="scene-actions">${playButton(latest, "scene-pill intro-play", "브리핑 듣기")}<button class="down-scene" data-scene="outside" aria-label="다음 장면으로">↓</button></div></div>
